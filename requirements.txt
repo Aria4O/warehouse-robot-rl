@@ -1,0 +1,6 @@
+gymnasium
+numpy
+pandas
+matplotlib
+tqdm
+notebook

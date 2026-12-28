@@ -60,9 +60,9 @@ pip install -r requirements.txt
 jupyter notebook
 ```
  
-Open `warehouse_robot.ipynb` and run all cells. Training is not seeded, so results will vary slightly between runs.
+Open `warehouse_robot.ipynb` and run all cells. Training is not seeded, so results will vary between runs.
  
-## Credits
+## Reference
  
 The agent classes follow the structure of Gymnasium's [Blackjack Q-learning tutorial](https://gymnasium.farama.org/tutorials/training_agents/blackjack_q_learning/). The environments, training and analysis are by Aria Orni.
  
